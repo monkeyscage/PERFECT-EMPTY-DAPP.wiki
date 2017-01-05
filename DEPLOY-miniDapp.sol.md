@@ -22,7 +22,7 @@ Now you need your CONTRACT ADDRESS, click on the transaction, and open the newly
 
 On the right side of the screen you should see the button COPY ADDRESS.
 
-Now you must substitute your new address to miniDappInterface.js (there are two addresses you must substitute with your new one).
+Now you must substitute your new address to [miniDappInterface.js](https://github.com/monkeyscage/PERFECT-EMPTY-DAPP/blob/master/js/miniDappInterface.js) (there are two addresses you must substitute with your new one).
 
 The last thing is the interface. If you don't modify the miniDapp, web3.js will be able to access its functions.
 
@@ -30,7 +30,7 @@ The last thing is the interface. If you don't modify the miniDapp, web3.js will 
 
 Under the button where you copied your address from, click > SHOW INTERFACE.
 
-Now you can copy your interface, and paste it into miniDappInterface.js in place of the old one.
+Now you can copy your interface, and paste it into [miniDappInterface.js](https://github.com/monkeyscage/PERFECT-EMPTY-DAPP/blob/master/js/miniDappInterface.js) in place of the old one.
 
 Your new miniDapp is now connected!
 
