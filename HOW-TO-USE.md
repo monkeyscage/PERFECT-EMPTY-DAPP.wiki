@@ -7,6 +7,7 @@ If you are looking to build your own Ethereum Dapp this is the easiest place to 
 Modify the following files:
 
 **[index.html](https://github.com/monkeyscage/PERFECT-EMPTY-DAPP/blob/master/index.html)** (the perfect empty dapp web page).
+
 **[mainDapp.js](https://github.com/monkeyscage/PERFECT-EMPTY-DAPP/blob/master/js/mainDapp.js)** (the file where you should put your custom javascript).
 
 Please note: 
