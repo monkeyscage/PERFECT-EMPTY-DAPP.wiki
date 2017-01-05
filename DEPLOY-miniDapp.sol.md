@@ -22,8 +22,9 @@ On the right side of the screen you should see the button COPY ADDRESS.
 
 Now you must substitute your new address to miniDappInterface.js (there are two addresses you must substitute with your new one).
 
-The last thing is the interface. If you don't modify the miniDapp web3.js will be able to access its functions.
-If instead you modify it:
+The last thing is the interface. If you don't modify the miniDapp, web3.js will be able to access its functions.
+
+**If instead you modify it:**
 
 Under the button where you copied your address from, click > SHOW INTERFACE.
 
