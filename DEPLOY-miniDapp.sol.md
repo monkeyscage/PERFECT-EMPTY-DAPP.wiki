@@ -1,0 +1,34 @@
+Open Mist Browser, specifically go to ETHEREUM WALLET at https://wallet.ethereum.org
+
+(find latest release [HERE](https://github.com/ethereum/mist/releases)).
+
+click on menu > CONTRACTS.
+
+click on button > DEPLOY NEW CONTRACT.
+
+copy/paste the miniDapp.sol code to the text area.
+
+Mist will try compiling the code, once done you will see a drop downmenu on the right side of the screeen.
+
+Select miniDapp from the drop down menu.
+
+Scroll to the bottom and click > DEPLOY.
+
+Wait to see the transaction complete on the wallets page.
+
+Now you need your CONTRACT ADDRESS, click on the transaction, and open the newly created CONTRACT.
+
+On the right side of the screen you should see the button COPY ADDRESS.
+
+Now you must substitute your new address to miniDappInterface.js (there are two addresses you must substitute with your new one).
+
+The last thing is the interface. If you don't modify the miniDapp web3.js will be able to access its functions.
+If instead you modify it:
+
+Under the button where you copied your address from, click > SHOW INTERFACE.
+
+Now you can copy your interface, and paste it into miniDappInterface.js in place of the old one.
+
+Your new miniDapp is now connected!
+
+
