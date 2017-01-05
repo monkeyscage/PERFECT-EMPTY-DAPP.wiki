@@ -10,11 +10,14 @@ Modify the following files:
 
 **[mainDapp.js](https://github.com/monkeyscage/PERFECT-EMPTY-DAPP/blob/master/js/mainDapp.js)** (the file where you should put your custom javascript).
 
+**[miniDapp.sol](https://github.com/monkeyscage/PERFECT-EMPTY-DAPP/blob/master/miniDapp.sol)** (your first smart contract!)
+
 Please note: 
 
 An Ethereum Dapp is pure html + javascript + solidity smart contract
 
-The PERFECT EMPTY DAPP contains html and basic javascript.
-You need a little smart contract to have a complete dapp, but the PERFECT EMPTY DAPP will save you all other time with html and js.
+The PERFECT EMPTY DAPP contains html and basic javascript, plus a mini smart contract miniDapp.sol (to be deployed)
+Read here how to DEPLOY A CONTRACT, in order to have a personal DataBase.
 
-You could start using [Alpha Layer](https://github.com/monkeyscage/Alpha-Layer), and learn how to pull existing informations from there.
+
+Or ou could start using [Alpha Layer](https://github.com/monkeyscage/Alpha-Layer), and learn how to pull/push existing public informations from/to there.
