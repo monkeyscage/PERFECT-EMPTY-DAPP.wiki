@@ -2,7 +2,9 @@ Open Mist Browser, specifically go to ETHEREUM WALLET at https://wallet.ethereum
 
 (find latest release [HERE](https://github.com/ethereum/mist/releases)).
 
-click on menu > CONTRACTS.
+choose **testnet** from the top menu.
+
+click on menu button > CONTRACTS.
 
 click on button > DEPLOY NEW CONTRACT.
 
