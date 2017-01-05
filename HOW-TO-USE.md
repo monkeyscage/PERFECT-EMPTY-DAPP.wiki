@@ -17,4 +17,4 @@ An Ethereum Dapp is pure html + javascript + solidity smart contract
 The PERFECT EMPTY DAPP contains html and basic javascript.
 You need a little smart contract to have a complete dapp, but the PERFECT EMPTY DAPP will save you all other time with html and js.
 
-You could start using Alpha Layer, and learn how to pull existing informations from there.
+You could start using [Alpha Layer](https://github.com/monkeyscage/Alpha-Layer), and learn how to pull existing informations from there.
