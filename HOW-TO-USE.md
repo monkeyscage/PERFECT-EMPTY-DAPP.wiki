@@ -16,7 +16,8 @@ Please note:
 
 An Ethereum Dapp is pure html + javascript + solidity smart contract
 
-The PERFECT EMPTY DAPP contains html and basic javascript, plus a mini smart contract miniDapp.sol (to be deployed)
+The PERFECT EMPTY DAPP contains html and basic javascript, plus a mini smart contract miniDapp.sol (to be deployed).
+
 Read here how to DEPLOY A CONTRACT, in order to have a personal DataBase.
 
 
