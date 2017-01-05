@@ -1,12 +1,15 @@
-The PERFECT EMPTY DAPPis very easy.
+The PERFECT EMPTY DAPP is very easy.
+
 A simple web app with included web3.js connecting you to the Ethereum Blockchain as soon as you enter the site.
 
 If you are looking to build your own Ethereum Dapp this is the easiest place to start from.
 
 Modify the following files:
 
-index.html (the perfect empty dapp web page)
-mainDapp.js (the file where you should put your javascript)
+**[index.html](https://github.com/monkeyscage/PERFECT-EMPTY-DAPP/blob/master/index.html)** (the perfect empty dapp web page).
+**[mainDapp.js](https://github.com/monkeyscage/PERFECT-EMPTY-DAPP/blob/master/js/mainDapp.js)** (the file where you should put your custom javascript).
+
+Please note: 
 
 An Ethereum Dapp is pure html + javascript + solidity smart contract
 
