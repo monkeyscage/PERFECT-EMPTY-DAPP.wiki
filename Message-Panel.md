@@ -11,4 +11,7 @@ Where:
 **"custom message"** is the custom message you want to add, it can be also html
 
 **"start"** can be ["start", "stop"] since the Message Panel works with Transaction Manager, and if you set "start" a loading icon will appear, while if you set stop the message panel will be visible WITHOUT the loading icon inside
-    
+
+You can hide it this way:
+
+**closeMsg();**
