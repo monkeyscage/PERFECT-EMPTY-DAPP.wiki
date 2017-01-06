@@ -3,37 +3,37 @@ The PERFECT EMPTY DAPP contains such kind of functions.
 
 When you trigger a transaction this is a tipical example code:
 
->
 
-> function set(){
 
->     contracts['miniDapp'].contract.setsimpleString("some-string",{from:""+web3.eth.accounts[selectedwallet], gas: 699999},function(err,transactionHash){
+ function set(){
 
->     if(err){
+     contracts['miniDapp'].contract.setsimpleString("some-string",{from:""+web3.eth.accounts[selectedwallet], gas: 699999},function(err,transactionHash){
 
->       console.log("Error: "+err);
+     if(err){
 
->     }else{
+       console.log("Error: "+err);
 
->     we show a "loading icon"
+     }else{
 
->     $("#loadingico").show();
+     we show a "loading icon"
 
->     we enable the MESSAGE PANEL [orange, green, red] with a message containing the transactionHash
+     $("#loadingico").show();
 
->     setMsg("orange","mining transaction: <a href='http://testnet.etherscan.io/tx/"+transactionHash+"' target='_blank'>"+transactionHash+"</a>","start");
->     
->     now we start the Transaction Manager, checking what is goin on on the blockchain every few seconds
+     we enable the MESSAGE PANEL [orange, green, red] with a message containing the transactionHash
 
->    checkTransaction("#loadingico",transactionHash,"SetSimpleString",699999,"thanks!");
+     setMsg("orange","mining transaction: <a href='http://testnet.etherscan.io/tx/"+transactionHash+"' target='_blank'>"+transactionHash+"</a>","start");
+     
+     now we start the Transaction Manager, checking what is goin on on the blockchain every few seconds
 
->    }
+    checkTransaction("#loadingico",transactionHash,"SetSimpleString",699999,"thanks!");
 
->    });
+    }
 
-> }
+    });
 
->
+ }
+
+
 
 
 
