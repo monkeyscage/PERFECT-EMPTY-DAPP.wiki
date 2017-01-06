@@ -3,6 +3,8 @@ The PERFECT EMPTY DAPP contains such kind of functions.
 
 When you trigger a transaction this is a tipical example code:
 
+>
+
 > function set(){
 
 >     contracts['miniDapp'].contract.setsimpleString("some-string",{from:""+web3.eth.accounts[selectedwallet], gas: 699999},function(err,transactionHash){
@@ -24,9 +26,14 @@ When you trigger a transaction this is a tipical example code:
 >     now we start the Transaction Manager, checking what is goin on on the blockchain every few seconds
 
 >    checkTransaction("#loadingico",transactionHash,"SetSimpleString",699999,"thanks!");
+
 >    }
+
 >    });
+
 > }
+
+>
 
 
 
