@@ -4,6 +4,7 @@ The PERFECT EMPTY DAPP contains such kind of functions.
 When you trigger a transaction this is a tipical example code:
 
 > function set(){
+
 >     contracts['miniDapp'].contract.setsimpleString("some-string",{from:""+web3.eth.accounts[selectedwallet], gas: 699999},function(err,transactionHash){
 
 >     if(err){
