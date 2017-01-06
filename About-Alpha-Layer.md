@@ -1,5 +1,5 @@
 **Alpha Layer** is imported and used to detect your customer and some possible public metadata associated to his wallet.
-The top right icon in the page is linked directly to **Alpha Layer Public Control Panel**.
+The top right icon in the [example](http://etherscape.io/dapp/index.html) is linked directly to **Alpha Layer Public Control Panel**.
 **Alpha Layer** is a public control panel and nothing more.
 If you want your customers to overwrite their informations on the **Alpha Layer** you have two options:
 
